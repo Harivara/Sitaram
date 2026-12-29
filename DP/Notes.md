@@ -23,3 +23,7 @@ else{
 // int notPick = solve(i-1, j, A, B);
 
 // return pick + notPick;
+
+
+
+When a problem asks you to select elements from both sides of an array and combine their results, consider Prefix DP + Suffix DP.
